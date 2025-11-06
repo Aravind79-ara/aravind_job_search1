@@ -26,7 +26,7 @@ const Jobse = () => {
         </div>
 
         <div className="recommended-sidebar">
-          <h4>Featured Roles</h4>
+          <h4>Featured Roles </h4>
           <div className="featured-job">
             <span className="job-badge"></span>
             <p>Senior Developer</p>
