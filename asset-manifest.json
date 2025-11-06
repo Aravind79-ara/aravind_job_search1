@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/aravind_job_search1/static/css/main.94aaf06b.css",
+    "main.js": "/aravind_job_search1/static/js/main.9d90bd3d.js",
+    "static/js/453.9b3fd7f0.chunk.js": "/aravind_job_search1/static/js/453.9b3fd7f0.chunk.js",
+    "index.html": "/aravind_job_search1/index.html",
+    "main.94aaf06b.css.map": "/aravind_job_search1/static/css/main.94aaf06b.css.map",
+    "main.9d90bd3d.js.map": "/aravind_job_search1/static/js/main.9d90bd3d.js.map",
+    "453.9b3fd7f0.chunk.js.map": "/aravind_job_search1/static/js/453.9b3fd7f0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.94aaf06b.css",
+    "static/js/main.9d90bd3d.js"
+  ]
+}
